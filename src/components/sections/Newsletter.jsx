@@ -1,6 +1,6 @@
 const Newsletter = () => {
   return (
-    <section className="bg-white py-20 lg:py-32">
+    <section id="newsletter" className="bg-white py-20 lg:py-32">
       <div className="container mx-auto px-4 lg:px-8">
         {/* Heading */}
         <div className="text-center mb-16">

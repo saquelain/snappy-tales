@@ -21,7 +21,7 @@ const Portfolio = () => {
   ];
 
   return (
-    <section className="bg-yellow-50 py-20 lg:py-32 relative overflow-hidden">
+    <section id="portfolio" className="bg-yellow-50 py-20 lg:py-32 relative overflow-hidden">
       <div className="container mx-auto px-4 lg:px-8">
         {/* Left Side - Character Illustration */}
         <div className="grid lg:grid-cols-2 gap-12 items-start mb-16">
@@ -48,7 +48,7 @@ const Portfolio = () => {
               Some of the Startups we've helped grow:
             </p>
             
-             <a href="#demo"
+             <a href="#newsletter"
               className="inline-block bg-primary hover:bg-primary/90 text-black font-bold px-8 py-4 rounded-full transition shadow-lg hover:shadow-xl"
             >
               Request a Demo

@@ -8,6 +8,19 @@ const Header = () => {
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
   const toggleTheme = () => setIsDark(!isDark);
 
+  const scrollToSection = (e, targetId) => {
+    e.preventDefault();
+    const element = document.getElementById(targetId);
+    if (element) {
+      const offsetTop = element.offsetTop - 80; // Account for fixed header
+      window.scrollTo({
+        top: offsetTop,
+        behavior: 'smooth'
+      });
+      setIsMenuOpen(false);
+    }
+  };
+
   return (
     <header className="fixed top-0 left-0 right-0 bg-white shadow-sm z-50">
       <nav className="container mx-auto px-4 lg:px-8 py-4">
@@ -23,10 +36,18 @@ const Header = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
-            <a href="#home" className="text-gray-700 hover:text-black font-medium transition bg-primary/20 px-4 py-2 rounded-full">
+            <a 
+              href="#home" 
+              onClick={(e) => scrollToSection(e, 'home')}
+              className="text-gray-700 hover:text-black font-medium transition bg-primary/20 px-4 py-2 rounded-full"
+            >
               Home
             </a>
-            <a href="#our-story" className="text-gray-700 hover:text-black font-medium transition">
+            <a 
+              href="#about" 
+              onClick={(e) => scrollToSection(e, 'about')}
+              className="text-gray-700 hover:text-black font-medium transition"
+            >
               Our Story
             </a>
             <div className="relative group">
@@ -37,7 +58,11 @@ const Header = () => {
                 </svg>
               </button>
             </div>
-            <a href="#contact" className="text-gray-700 hover:text-black font-medium transition">
+            <a 
+              href="#contact" 
+              onClick={(e) => scrollToSection(e, 'contact')}
+              className="text-gray-700 hover:text-black font-medium transition"
+            >
               Contact Us
             </a>
           </div>
@@ -55,7 +80,8 @@ const Header = () => {
 
             {/* Book A Call Button */}
             
-            <a  href="#book-call"
+            <a  href="#newsletter"
+              onClick={(e) => scrollToSection(e, 'newsletter')}
               className="bg-primary hover:bg-primary/90 text-black font-bold px-6 py-2.5 rounded-full transition shadow-md hover:shadow-lg hidden md:block"
             >
               Book A Call
@@ -77,37 +103,37 @@ const Header = () => {
           <div className="md:hidden mt-4 pb-4 border-t pt-4">
             <div className="flex flex-col gap-4">
               
-            <a    href="#home"
+             <a   href="#home"
+                onClick={(e) => scrollToSection(e, 'home')}
                 className="text-gray-700 hover:text-black font-medium transition bg-primary/20 px-4 py-2 rounded-full"
-                onClick={toggleMenu}
               >
                 Home
               </a>
               
-            <a    href="#our-story"
+             <a   href="#about"
+                onClick={(e) => scrollToSection(e, 'about')}
                 className="text-gray-700 hover:text-black font-medium transition px-4 py-2"
-                onClick={toggleMenu}
               >
                 Our Story
               </a>
               
              <a   href="#services"
+                onClick={(e) => scrollToSection(e, 'services')}
                 className="text-gray-700 hover:text-black font-medium transition px-4 py-2"
-                onClick={toggleMenu}
               >
                 Services
               </a>
               
              <a   href="#contact"
+                onClick={(e) => scrollToSection(e, 'contact')}
                 className="text-gray-700 hover:text-black font-medium transition px-4 py-2"
-                onClick={toggleMenu}
               >
                 Contact Us
               </a>
               
-             <a   href="#book-call"
+             <a   href="#newsletter"
+                onClick={(e) => scrollToSection(e, 'newsletter')}
                 className="bg-primary hover:bg-primary/90 text-black font-bold px-6 py-2.5 rounded-full transition text-center"
-                onClick={toggleMenu}
               >
                 Book A Call
               </a>

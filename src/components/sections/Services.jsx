@@ -33,7 +33,7 @@ const Services = () => {
   ];
 
   return (
-    <section className="bg-white py-20 lg:py-32">
+    <section id="services" className="bg-white py-20 lg:py-32">
       <div className="container mx-auto px-4 lg:px-8">
         {/* Section Header */}
         <div className="mb-16">
@@ -116,7 +116,7 @@ const Services = () => {
         {/* Request Demo Button */}
         <div className="text-center mt-16">
           
-         <a   href="#demo"
+         <a   href="#newsletter"
             className="inline-block bg-primary hover:bg-primary/90 text-black font-bold px-8 py-4 rounded-full transition shadow-lg hover:shadow-xl"
           >
             Request a Demo

@@ -11,27 +11,29 @@ import Newsletter from './components/sections/Newsletter'
 import Footer from './components/sections/Footer'
 import ScrollToTop from './components/ui/ScrollToTop'
 import Loader from './components/ui/Loader'
+import Scrollbar from 'smooth-scrollbar';
 
 function App() {
+  
   return (
     <>
       <Loader />
-      <div className="min-h-screen">
-        <Header />
-        <main className="pt-20">
-          <Hero />
-          <About />
-          <Portfolio />
-          <Services />
-          <CTA />
-          <WhyChoose />
-          <Process />
-          <Testimonials />
-          <Newsletter />
-        </main>
-        <Footer />
-        <ScrollToTop />
-      </div>
+        <div className="min-h-screen">
+          <Header />
+          <main className="pt-20">
+            <Hero />
+            <About />
+            <Portfolio />
+            <Services />
+            <CTA />
+            <WhyChoose />
+            <Process />
+            <Testimonials />
+            <Newsletter />
+          </main>
+          <Footer />
+          <ScrollToTop />
+        </div>
     </>
   )
 }

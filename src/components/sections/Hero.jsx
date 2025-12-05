@@ -1,6 +1,6 @@
 const Hero = () => {
   return (
-    <section className="relative bg-white overflow-hidden">
+    <section id="home" className="relative bg-white overflow-hidden">
       <div className="container mx-auto px-4 lg:px-8 py-20 lg:py-32">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Side - Illustration */}
@@ -62,7 +62,7 @@ const Hero = () => {
 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
                   
-                 <a   href="#demo"
+                 <a   href="#about"
                     className="bg-black text-white font-bold px-8 py-4 rounded-full hover:bg-gray-800 transition shadow-lg hover:shadow-xl inline-block"
                   >
                     Request a Demo

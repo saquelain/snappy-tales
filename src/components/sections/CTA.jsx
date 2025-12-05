@@ -9,7 +9,7 @@ const CTA = () => {
             AND SCALE YOUR BUSINESS?
           </h2>
           
-          <a  href="#consultation"
+          <a  href="#newsletter"
             className="inline-block bg-primary hover:bg-primary/90 text-black font-bold px-10 py-5 rounded-full transition shadow-lg hover:shadow-xl text-lg"
           >
             Free Strategy Consultation
